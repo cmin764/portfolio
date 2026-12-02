@@ -84,7 +84,7 @@ Every diagram has a yellow legend box in a corner (`#fff9db` fill, solid, no bor
 
 | File | Purpose |
 |------|---------|
-| `src/diagrams/<id>.md` | Mermaid C4 source (committed, Cursor-previewable) |
+| `src/diagrams/<id>.md` | Mermaid C4 source (committed, Grok Build-previewable) |
 | `public/diagrams/<id>.svg` | Exported SVG rendered in the portfolio |
 | `docs/diagram-briefs.md` | Node/edge table and design constraints per project |
 | `.claude/skills/diagram/references/color-palette.md` | Authoritative hex values |

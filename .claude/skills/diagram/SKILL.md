@@ -172,7 +172,7 @@ In Excalidraw, use a multiline bound text element with the name on the first lin
 
 ### Output
 
-Write the diagram to **`src/diagrams/<id>.md`** as a Markdown file with a mermaid code block. This is the single source file ; it serves as both the committed diagram source and the Cursor-previewable file. Do NOT create a separate `.mmd` file alongside it.
+Write the diagram to **`src/diagrams/<id>.md`** as a Markdown file with a mermaid code block. This is the single source file ; it serves as both the committed diagram source and the Grok Build-previewable file. Do NOT create a separate `.mmd` file alongside it.
 
 Format:
 ```markdown
@@ -189,9 +189,9 @@ Create `src/diagrams/` if it doesn't exist.
 
 ## Phase 4: Local preview
 
-**Primary method (Cursor IDE):**
+**Primary method (Grok Build desktop app):**
 
-1. Open the `.md` file directly in Cursor:
+1. Open the `.md` file directly in Grok Build:
    ```bash
    cursor src/diagrams/<id>.md
    ```
@@ -202,7 +202,7 @@ The `.md` file IS the source; no separate preview file needed. It is committed t
 
 **Fallback (browser):**
 
-If Cursor isn't available, write `src/diagrams/<id>-preview.html` (gitignored):
+If Grok Build isn't available, write `src/diagrams/<id>-preview.html` (gitignored):
 
 ```html
 <!DOCTYPE html>
