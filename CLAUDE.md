@@ -104,7 +104,7 @@ Run `/diagram "Project Name"` to generate a C4 architecture diagram for any proj
 1. Research: read `docs/diagram-briefs.md`, `src/data/projects.ts`, `docs/system-design.md`, and all `learnings/`
 2. Interview: resolve ambiguities in the brief
 3. Draft Mermaid in `src/diagrams/<id>.md`
-4. Preview in Cursor (Cmd+Shift+V)
+4. Preview in Grok Build (Cmd+Shift+V)
 5. Refine with user; save project-agnostic corrections as learnings
 6. Export: SVG via mermaid-cli (option a) or Excalidraw via MCP for polish (option b)
 7. Review the exported diagram against Mermaid source, brief, and card; backpropagate any corrections to all four files; commit skill/learnings first, then diagram artifacts
